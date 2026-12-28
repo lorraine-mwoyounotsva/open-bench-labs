@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <title>
+      Open Bench Labs: 354 free interactive science and maths simulations
+    </title>
+    <meta
+      name="description"
+      content="354 free virtual lab simulations for physics, chemistry, biology, maths and engineering. Change variables, run experiments and record results in your browser."
+    />
+    <link rel="canonical" href="https://www.example.com/"/>
+    <meta
+      property="og:title"
+      content="Open Bench Labs: 354 free interactive science and maths simulations"
+    />
+    <meta
+      property="og:description"
+      content="354 free virtual lab simulations for physics, chemistry, biology, maths and engineering. Change variables, run experiments and record results in your browser."
+    />
+    <meta property="og:type" content="website"/>
+    <meta property="og:url" content="https://www.example.com/"/>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2030%2030%22%3E%3Crect%20width%3D%2230%22%20height%3D%2230%22%20rx%3D%227%22%20fill%3D%22%232b3cff%22%2F%3E%3Cpath%20d%3D%22M11%203h8v2h-1v7l7%2011a3%203%200%200%201-2.6%204.5H7.6A3%203%200%200%201%205%2023l7-11V5h-1z%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M8.5%2021h13l1.6%202.6c.4.7-.1%201.4-.8%201.4H7.7c-.8%200-1.2-.8-.8-1.4z%22%20fill%3D%22%23ffcc33%22%2F%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2217%22%20r%3D%221.4%22%20fill%3D%22%232b3cff%22%2F%3E%3C%2Fsvg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/site.css"/>
+  </head>
+  <body data-root="">
+    <header class="top">
+      <div class="in">
+        <a
+          class="logo"
+          href="index.html"
+        ><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
+            <path
+              d="M11 3h8v2h-1v7l7 11a3 3 0 0 1-2.6 4.5H7.6A3 3 0 0 1 5 23l7-11V5h-1z"
+              fill="#fff"
+            />
+            <path
+              d="M8.5 21h13l1.6 2.6c.4.7-.1 1.4-.8 1.4H7.7c-.8 0-1.2-.8-.8-1.4z"
+              fill="#ffcc33"
+            />
+            <circle cx="14" cy="17" r="1.4" fill="#2b3cff"/></svg>Open Bench Labs</a>
+        <button
+          class="menu"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav"
+          onclick="
+            var o = this.parentNode.classList.toggle('open');
+            this.setAttribute('aria-expanded', o);
+          "
+        >
+          <span class="bars" aria-hidden="true"></span>Menu
+        </button>
+        <nav class="links" id="nav" aria-label="Subjects">
+          <a href="physics/index.html">Physics</a><a href="chemistry/index.html">Chemistry</a><a href="biology/index.html">Biology</a><a href="mathematics/index.html">Mathematics</a><a href="engineering/index.html">Engineering</a><a href="about.html">About</a><a class="m-only" href="terms.html">Terms &amp; Conditions</a><a class="m-only" href="privacy.html">Privacy Policy</a>
+        </nav>
+      </div>
+    </header>
+    <section class="band hero">
+      <div class="wrap">
+        <div class="hero-top">
+          <h1>Science labs that run in a browser tab</h1>
+          <div>
+            <p>
+              354 free interactive simulations where learners form a hypothesis,
+              change the variables and measure what happens. Physics, chemistry,
+              biology, maths and engineering, for schools without a lab, and for
+              university and technical training. No sign-up, nothing to install.
+            </p>
+            <div class="cta">
+              <a class="btn solid" href="#subjects">Explore subjects</a><a class="btn" href="#how">How it works</a>
+            </div>
+          </div>
+        </div>
+        <div class="bench">
+          <div class="fig">
+            <canvas id="heroCv" aria-label="Live simulation"></canvas>
+          </div>
+          <div class="side">
+            <p class="hint" id="heroHint" hidden></p>
+            <div class="tabs" id="heroTabs">
+              <button
+                data-id="pendulum"
+                data-url="physics/oscillations-and-waves/simple-harmonic-motion.html"
+                aria-pressed="true"
+              >
+                Pendulum</button><button
+                data-id="projectile"
+                data-url="physics/mechanics/projectile-and-circular-motion.html"
+                aria-pressed="false"
+              >
+                Projectile</button><button
+                data-id="ohm"
+                data-url="physics/electricity/ohm-s-law.html"
+                aria-pressed="false"
+              >
+                Circuit
+              </button>
+            </div>
+            <div id="heroCtl" style="display: grid; gap: 10px"></div>
+            <div class="reads" id="heroRead"></div>
+            <div class="row">
+              <button class="sbtn" id="heroPlay">Pause</button><a
+                class="sbtn pri"
+                id="heroOpen"
+                href="physics/oscillations-and-waves/simple-harmonic-motion.html"
+                style="
+                  display: inline-flex;
+                  align-items: center;
+                  text-decoration: none;
+                "
+              >Open full lab</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="strip">
+      <a
+        href="physics/index.html"
+      ><b>Physics</b><span>14 topics · 89 labs</span></a><a
+        href="chemistry/index.html"
+      ><b>Chemistry</b><span>13 topics · 64 labs</span></a><a
+        href="biology/index.html"
+      ><b>Biology</b><span>13 topics · 75 labs</span></a><a
+        href="mathematics/index.html"
+      ><b>Mathematics</b><span>13 topics · 77 labs</span></a><a
+        href="engineering/index.html"
+      ><b>Engineering</b><span>8 topics · 49 labs</span></a>
+    </div>
+    <section class="band" id="subjects">
+      <div class="wrap">
+        <div class="head">
+          <h2>Choose a subject</h2>
+          <div class="search">
+            <input
+              type="search"
+              id="q"
+              placeholder="Search all 354 labs, e.g. osmosis"
+              aria-label="Search labs"
+            />
+            <div class="hits" id="hits"></div>
+          </div>
+        </div>
+        <div class="subjects">
+          <a
+            class="subj"
+            href="physics/index.html"
+            style="--c: var(--phy); --on: #fff; --t: var(--phy)"
+          ><div class="sart gridbg">
+              <svg
+                viewBox="0 0 80 80"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="40" cy="40" r="5" fill="currentColor"/>
+                <ellipse cx="40" cy="40" rx="32" ry="12"/>
+                <ellipse
+                  cx="40"
+                  cy="40"
+                  rx="32"
+                  ry="12"
+                  transform="rotate(60 40 40)"
+                />
+                <ellipse
+                  cx="40"
+                  cy="40"
+                  rx="32"
+                  ry="12"
+                  transform="rotate(-60 40 40)"
+                />
+              </svg>
+            </div>
+            <div class="sbody">
+              <h3 style="font-size: 22px">Physics</h3>
+              <p>
+                Motion, forces, energy, waves and electricity, down to the
+                quantum and out to the cosmos.
+              </p>
+              <div class="meta">
+                <span>14 topics</span><span class="ready">89 labs</span>
+              </div>
+            </div></a><a
+            class="subj"
+            href="chemistry/index.html"
+            style="--c: var(--che); --on: #fff; --t: var(--che)"
+          ><div class="sart gridbg">
+              <svg
+                viewBox="0 0 80 80"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M31 8h18M34 8v22L16 64a6 6 0 0 0 5 9h38a6 6 0 0 0 5-9L46 30V8"
+                />
+                <path d="M22 52h36"/>
+                <circle cx="36" cy="62" r="3" fill="currentColor"/>
+                <circle cx="47" cy="58" r="2" fill="currentColor"/>
+              </svg>
+            </div>
+            <div class="sbody">
+              <h3 style="font-size: 22px">Chemistry</h3>
+              <p>
+                Atoms, bonding and reactions, and the chemistry behind
+                materials, medicines and industry.
+              </p>
+              <div class="meta">
+                <span>13 topics</span><span class="ready">64 labs</span>
+              </div>
+            </div></a><a
+            class="subj"
+            href="biology/index.html"
+            style="--c: var(--bio); --on: #fff; --t: var(--bio)"
+          ><div class="sart gridbg">
+              <svg
+                viewBox="0 0 80 80"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M26 6c0 18 28 18 28 34S26 56 26 74M54 6c0 18-28 18-28 34s28 16 28 34"
+                />
+                <path d="M30 16h20M28 40h24M30 64h20M34 28h12M34 52h12"/>
+              </svg>
+            </div>
+            <div class="sbody">
+              <h3 style="font-size: 22px">Biology</h3>
+              <p>
+                Cells, genetics, evolution, the human body and the ecosystems
+                that connect all life.
+              </p>
+              <div class="meta">
+                <span>13 topics</span><span class="ready">75 labs</span>
+              </div>
+            </div></a><a
+            class="subj"
+            href="mathematics/index.html"
+            style="
+              --c: var(--mat);
+              --on: #111;
+              --t: light-dark(#7a5a00, #ffd257);
+            "
+          ><div class="sart gridbg">
+              <svg
+                viewBox="0 0 80 80"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M10 70h62M14 74V8"/>
+                <path d="M18 62C30 10 46 10 58 40s10 20 14 6"/>
+                <circle cx="38" cy="18" r="3" fill="currentColor"/>
+              </svg>
+            </div>
+            <div class="sbody">
+              <h3 style="font-size: 22px">Mathematics</h3>
+              <p>
+                Number, algebra, geometry, statistics and calculus: the language
+                every science runs on.
+              </p>
+              <div class="meta">
+                <span>13 topics</span><span class="ready">77 labs</span>
+              </div>
+            </div></a><a
+            class="subj"
+            href="engineering/index.html"
+            style="--c: var(--eng); --on: #fff; --t: var(--eng)"
+          ><div class="sart gridbg">
+              <svg
+                viewBox="0 0 80 80"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle
+                  cx="40"
+                  cy="40"
+                  r="22"
+                  stroke-width="10"
+                  stroke-dasharray="7 6.8"
+                />
+                <circle cx="40" cy="40" r="15"/>
+                <circle cx="40" cy="40" r="5" fill="currentColor"/>
+              </svg>
+            </div>
+            <div class="sbody">
+              <h3 style="font-size: 22px">Engineering</h3>
+              <p>
+                Mechanical, electrical, civil, chemical and control systems:
+                science put to work.
+              </p>
+              <div class="meta">
+                <span>8 topics</span><span class="ready">49 labs</span>
+              </div>
+            </div></a>
+        </div>
+      </div>
+    </section>
+    <section class="band paper" id="how">
+      <div class="wrap">
+        <div class="head">
+          <h2>Every lab works like a real one</h2>
+          <p>
+            Each simulation follows the same inquiry loop, and every diagram can
+            be dragged, tapped and explored directly, so learners experiment
+            instead of just watching.
+          </p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <i>?</i>
+            <h3>Ask a question</h3>
+            <p>
+              Every lab opens with a guiding question, from “What sets a
+              pendulum’s period?” to “Where is the equivalence point?”
+            </p>
+          </div>
+          <div class="step">
+            <i>H</i>
+            <h3>Write a hypothesis</h3>
+            <p>
+              Learners note a prediction in the lab notebook before touching a
+              slider.
+            </p>
+          </div>
+          <div class="step">
+            <i>Δ</i>
+            <h3>Get hands-on</h3>
+            <p>
+              Drag the pendulum, aim the launcher, move charges and lenses, or
+              stir the particles. Sliders and live readings follow along.
+            </p>
+          </div>
+          <div class="step">
+            <i>✓</i>
+            <h3>Record and conclude</h3>
+            <p>
+              Each trial is logged to a data table that can be copied into a lab
+              report.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="band">
+      <div class="wrap">
+        <div class="head">
+          <h2>Build your own experiment</h2>
+          <p>Set up exactly what your question shows, then measure it.</p>
+        </div>
+        <div class="grid">
+          <a
+            class="card"
+            href="physics/electricity/series-and-parallel-circuits.html"
+            data-s="physics"
+            data-t="electricity"
+            data-k="series and parallel circuits"
+            data-n="Series and parallel circuits"
+            data-sn="Physics"
+          ><div class="fig"><canvas data-thumb></canvas></div>
+            <div class="body">
+              <h3>Circuit builder</h3>
+              <p>
+                Place cells, bulbs, resistors, switches, ammeters and voltmeters
+                anywhere. A real circuit solver gives every current and voltage.
+              </p>
+            </div></a><a
+            class="card"
+            href="mathematics/geometry/circle-theorems.html"
+            data-s="mathematics"
+            data-t="geometry"
+            data-k="circle theorems"
+            data-n="Circle theorems"
+            data-sn="Mathematics"
+          ><div class="fig"><canvas data-thumb></canvas></div>
+            <div class="body">
+              <h3>Circle theorem builder</h3>
+              <p>
+                Add points, chords, radii and tangents to match any exam
+                diagram. Every angle is measured and the theorem is named.
+              </p>
+            </div></a><a
+            class="card"
+            href="biology/the-heart/blood-flow-through-the-heart.html"
+            data-s="biology"
+            data-t="the-heart"
+            data-k="blood flow through the heart"
+            data-n="Blood flow through the heart"
+            data-sn="Biology"
+          ><div class="fig"><canvas data-thumb></canvas></div>
+            <div class="body">
+              <h3>The beating heart</h3>
+              <p>
+                A pumping heart with timed valves, real pressures, an ECG and
+                lub-dub heart sounds.
+              </p>
+            </div></a>
+        </div>
+      </div>
+    </section>
+    <section class="band">
+      <div class="wrap">
+        <div class="head">
+          <h2>Featured labs</h2>
+          <p>
+            Nine flagship simulations. Each thumbnail is the simulation itself,
+            running on your device.
+          </p>
+        </div>
+        <div class="grid">
+          <a
+            class="card"
+            href="physics/oscillations-and-waves/simple-harmonic-motion.html"
+            data-f="pendulum"
+          ><div class="fig"><canvas data-thumb></canvas></div>
+            <div class="body">
+              <span class="meta"><span>Physics</span></span>
+              <h3>Simple pendulum</h3>
+              <p>Change length, gravity and damping, then time the swing.</p>
+            </div></a><a
+            class="card"
+            href="physics/mechanics/projectile-and-circular-motion.html"
+            data-f="projectile"
+          ><div class="fig"><canvas data-thumb></canvas></div>
+            <div class="body">
+              <span class="meta"><span>Physics</span></span>
+              <h3>Projectile motion</h3>
+              <p>
+                Launch at any speed and angle. Find the angle for maximum range.
+              </p>
+            </div></a><a
+            class="card"
+            href="physics/electricity/ohm-s-law.html"
+            data-f="ohm"
+          ><div class="fig"><canvas data-thumb></canvas></div>
+            <div class="body">
+              <span class="meta"><span>Engineering</span></span>
+              <h3>Ohm&#39;s law circuit</h3>
+              <p>
+                Set battery voltage and resistance; watch current and bulb power
+                respond.
+              </p>
+            </div></a><a
+            class="card"
+            href="chemistry/acids-bases-and-salts/titration.html"
+            data-f="titration"
+          ><div class="fig"><canvas data-thumb></canvas></div>
+            <div class="body">
+              <span class="meta"><span>Chemistry</span></span>
+              <h3>Acid-base titration</h3>
+              <p>
+                Add sodium hydroxide to 25 mL of acid and trace the pH curve to
+                the equivalence point.
+              </p>
+            </div></a><a
+            class="card"
+            href="physics/thermal-physics/gas-laws.html"
+            data-f="gas"
+          ><div class="fig"><canvas data-thumb></canvas></div>
+            <div class="body">
+              <span class="meta"><span>Chemistry</span></span>
+              <h3>Gas laws in a box</h3>
+              <p>
+                Heat, compress or add particles and see the pressure follow PV =
+                nRT.
+              </p>
+            </div></a><a
+            class="card"
+            href="biology/genetics/mendelian-inheritance.html"
+            data-f="punnett"
+          ><div class="fig"><canvas data-thumb></canvas></div>
+            <div class="body">
+              <span class="meta"><span>Biology</span></span>
+              <h3>Mendelian genetics</h3>
+              <p>
+                Cross two pea plants and compare expected Punnett ratios with a
+                random sample of offspring.
+              </p>
+            </div></a><a
+            class="card"
+            href="biology/ecology/populations.html"
+            data-f="ecology"
+          ><div class="fig"><canvas data-thumb></canvas></div>
+            <div class="body">
+              <span class="meta"><span>Biology</span></span>
+              <h3>Predator and prey</h3>
+              <p>
+                Model hares and lynx with Lotka-Volterra equations and watch the
+                cycles emerge.
+              </p>
+            </div></a><a
+            class="card"
+            href="mathematics/trigonometry/graphs-and-equations.html"
+            data-f="waves"
+          ><div class="fig"><canvas data-thumb></canvas></div>
+            <div class="body">
+              <span class="meta"><span>Math</span></span>
+              <h3>Transforming sine waves</h3>
+              <p>
+                Stretch, shift and slide y = A·sin(Bx + C) + D and see each
+                parameter act on the graph.
+              </p>
+            </div></a><a
+            class="card"
+            href="engineering/mechanical/mechanisms-gears-cams-linkages.html"
+            data-f="gears"
+          ><div class="fig"><canvas data-thumb></canvas></div>
+            <div class="body">
+              <span class="meta"><span>Engineering</span></span>
+              <h3>Gear trains</h3>
+              <p>
+                Mesh two gears and trade speed for torque. See why bikes and
+                gearboxes work.
+              </p>
+            </div></a>
+        </div>
+      </div>
+    </section>
+    <section class="band free">
+      <div class="wrap">
+        <div class="head">
+          <h2>Free for everyone</h2>
+          <p>
+            Every lab is free to use, for students, teachers and trainers
+            anywhere.
+          </p>
+        </div>
+        <div class="feat">
+          <div>
+            <h3>No sign-up</h3>
+            <p>
+              Open any lab and start experimenting. There are no accounts or
+              passwords.
+            </p>
+          </div>
+          <div>
+            <h3>Works on any device</h3>
+            <p>
+              Phones, tablets, Chromebooks and laptops, in any modern browser.
+            </p>
+          </div>
+          <div>
+            <h3>Share a link</h3>
+            <p>
+              Every lab has its own page, so teachers can send students straight
+              to it.
+            </p>
+          </div>
+          <div>
+            <h3>Safe experiments</h3>
+            <p>
+              Acids, radiation and high voltages without any of the risk or the
+              cost.
+            </p>
+          </div>
+          <div>
+            <h3>Notebook built in</h3>
+            <p>Hypotheses and trial tables stay on the page for writing up.</p>
+          </div>
+          <div>
+            <h3>From school to university</h3>
+            <p>Labs cover K-12, higher education and technical training.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="band">
+      <div class="wrap">
+        <div>
+          <b>Open Bench Labs</b>
+          <p style="margin-top: 8px">
+            Free virtual science and maths labs. 354 interactive labs for every
+            learner and teacher.
+          </p>
+          <p style="margin-top: 12px">© 2026 Open Bench Labs</p>
+        </div>
+        <div>
+          <b>Subjects</b>
+          <ul>
+            <li><a href="physics/index.html">Physics</a></li>
+            <li><a href="chemistry/index.html">Chemistry</a></li>
+            <li><a href="biology/index.html">Biology</a></li>
+            <li><a href="mathematics/index.html">Mathematics</a></li>
+            <li><a href="engineering/index.html">Engineering</a></li>
+          </ul>
+        </div>
+        <div>
+          <b>Site</b>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact &amp; support</a></li>
+          </ul>
+        </div>
+        <div>
+          <b>Legal</b>
+          <ul>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <script src="assets/js/engines.js"></script>
+    <script src="assets/js/labs.js"></script>
+    <script src="assets/js/catalog.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Physical chemistry: Chemistry Simulations | Open Bench Labs</title>
+    <meta
+      name="description"
+      content="Free interactive physical chemistry simulations: Gas laws, Thermochemistry (enthalpy, Hess&#39;s law), Entropy and Gibbs free energy, Reaction rates (kinetics), Chemical equilibrium, Le Chatelier&#39;s principle."
+    />
+    <link
+      rel="canonical"
+      href="https://www.example.com/chemistry/physical-chemistry/"
+    />
+    <meta
+      property="og:title"
+      content="Physical chemistry: Chemistry Simulations | Open Bench Labs"
+    />
+    <meta
+      property="og:description"
+      content="Free interactive physical chemistry simulations: Gas laws, Thermochemistry (enthalpy, Hess&#39;s law), Entropy and Gibbs free energy, Reaction rates (kinetics), Chemical equilibrium, Le Chatelier&#39;s principle."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://www.example.com/chemistry/physical-chemistry/"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2030%2030%22%3E%3Crect%20width%3D%2230%22%20height%3D%2230%22%20rx%3D%227%22%20fill%3D%22%232b3cff%22%2F%3E%3Cpath%20d%3D%22M11%203h8v2h-1v7l7%2011a3%203%200%200%201-2.6%204.5H7.6A3%203%200%200%201%205%2023l7-11V5h-1z%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M8.5%2021h13l1.6%202.6c.4.7-.1%201.4-.8%201.4H7.7c-.8%200-1.2-.8-.8-1.4z%22%20fill%3D%22%23ffcc33%22%2F%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2217%22%20r%3D%221.4%22%20fill%3D%22%232b3cff%22%2F%3E%3C%2Fsvg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../assets/css/site.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.example.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Chemistry",
+            "item": "https://www.example.com/chemistry/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Physical chemistry",
+            "item": "https://www.example.com/chemistry/physical-chemistry/"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body data-root="../../">
+    <header class="top">
+      <div class="in">
+        <a class="logo" href="../../index.html"
+          ><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
+            <path
+              d="M11 3h8v2h-1v7l7 11a3 3 0 0 1-2.6 4.5H7.6A3 3 0 0 1 5 23l7-11V5h-1z"
+              fill="#fff"
+            />
+            <path
+              d="M8.5 21h13l1.6 2.6c.4.7-.1 1.4-.8 1.4H7.7c-.8 0-1.2-.8-.8-1.4z"
+              fill="#ffcc33"
+            />
+            <circle cx="14" cy="17" r="1.4" fill="#2b3cff" /></svg
+          >Open Bench Labs</a
+        >
+        <button
+          class="menu"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav"
+          onclick="
+            var o = this.parentNode.classList.toggle('open');
+            this.setAttribute('aria-expanded', o);
+          "
+        >
+          <span class="bars" aria-hidden="true"></span>Menu
+        </button>
+        <nav class="links" id="nav" aria-label="Subjects">
+          <a href="../../physics/index.html">Physics</a
+          ><a href="../../chemistry/index.html" aria-current="page">Chemistry</a
+          ><a href="../../biology/index.html">Biology</a
+          ><a href="../../mathematics/index.html">Mathematics</a
+          ><a href="../../engineering/index.html">Engineering</a
+          ><a href="../../about.html">About</a
+          ><a class="m-only" href="../../terms.html">Terms &amp; Conditions</a
+          ><a class="m-only" href="../../privacy.html">Privacy Policy</a>
+        </nav>
+      </div>
+    </header>
+    <main class="band">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="../../index.html">Home</a><span>›</span
+          ><a href="../../chemistry/index.html">Chemistry</a><span>›</span
+          ><b>Physical chemistry</b>
+        </nav>
+        <div
+          class="sban gridbg"
+          style="--c: var(--che); --on: #fff; --t: var(--che)"
+        >
+          <svg
+            viewBox="0 0 80 80"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M31 8h18M34 8v22L16 64a6 6 0 0 0 5 9h38a6 6 0 0 0 5-9L46 30V8"
+            />
+            <path d="M22 52h36" />
+            <circle cx="36" cy="62" r="3" fill="currentColor" />
+            <circle cx="47" cy="58" r="2" fill="currentColor" />
+          </svg>
+          <div>
+            <div class="k">Chemistry</div>
+            <h1>Physical chemistry</h1>
+            <p>
+              6 interactive labs for physical chemistry. Pick one to start
+              experimenting.
+            </p>
+          </div>
+        </div>
+        <div class="tiles" style="--c: var(--che); --on: #fff; --t: var(--che)">
+          <a class="tile" href="gas-laws.html" data-f="gas" data-sn="Chemistry"
+            ><div class="fig"><canvas data-thumb></canvas></div>
+            <b>Gas laws</b><span>Open lab →</span></a
+          ><a
+            class="tile"
+            href="thermochemistry-enthalpy-hess-s-law.html"
+            data-s="chemistry"
+            data-t="physical-chemistry"
+            data-k="thermochemistry (enthalpy, hess&#39;s law)"
+            data-n="Thermochemistry (enthalpy, Hess&#39;s law)"
+            data-sn="Chemistry"
+            ><div class="fig"><canvas data-thumb></canvas></div>
+            <b>Thermochemistry (enthalpy, Hess&#39;s law)</b
+            ><span>Open lab →</span></a
+          ><a
+            class="tile"
+            href="entropy-and-gibbs-free-energy.html"
+            data-s="chemistry"
+            data-t="physical-chemistry"
+            data-k="entropy and gibbs free energy"
+            data-n="Entropy and Gibbs free energy"
+            data-sn="Chemistry"
+            ><div class="fig"><canvas data-thumb></canvas></div>
+            <b>Entropy and Gibbs free energy</b><span>Open lab →</span></a
+          ><a
+            class="tile"
+            href="reaction-rates-kinetics.html"
+            data-s="chemistry"
+            data-t="physical-chemistry"
+            data-k="reaction rates (kinetics)"
+            data-n="Reaction rates (kinetics)"
+            data-sn="Chemistry"
+            ><div class="fig"><canvas data-thumb></canvas></div>
+            <b>Reaction rates (kinetics)</b><span>Open lab →</span></a
+          ><a
+            class="tile"
+            href="chemical-equilibrium.html"
+            data-s="chemistry"
+            data-t="physical-chemistry"
+            data-k="chemical equilibrium"
+            data-n="Chemical equilibrium"
+            data-sn="Chemistry"
+            ><div class="fig"><canvas data-thumb></canvas></div>
+            <b>Chemical equilibrium</b><span>Open lab →</span></a
+          ><a
+            class="tile"
+            href="le-chatelier-s-principle.html"
+            data-s="chemistry"
+            data-t="physical-chemistry"
+            data-k="le chatelier&#39;s principle"
+            data-n="Le Chatelier&#39;s principle"
+            data-sn="Chemistry"
+            ><div class="fig"><canvas data-thumb></canvas></div>
+            <b>Le Chatelier&#39;s principle</b><span>Open lab →</span></a
+          >
+        </div>
+
+        <div class="pn">
+          <a class="btn" href="../stoichiometry/index.html">← Stoichiometry</a
+          ><a class="btn" href="../acids-bases-and-salts/index.html"
+            >Acids, bases and salts →</a
+          >
+        </div>
+      </div>
+    </main>
+    <footer class="band">
+      <div class="wrap">
+        <div>
+          <b>Open Bench Labs</b>
+          <p style="margin-top: 8px">
+            Free virtual science and maths labs. 354 interactive labs for every
+            learner and teacher.
+          </p>
+          <p style="margin-top: 12px">© 2026 Open Bench Labs</p>
+        </div>
+        <div>
+          <b>Subjects</b>
+          <ul>
+            <li><a href="../../physics/index.html">Physics</a></li>
+            <li><a href="../../chemistry/index.html">Chemistry</a></li>
+            <li><a href="../../biology/index.html">Biology</a></li>
+            <li><a href="../../mathematics/index.html">Mathematics</a></li>
+            <li><a href="../../engineering/index.html">Engineering</a></li>
+          </ul>
+        </div>
+        <div>
+          <b>Site</b>
+          <ul>
+            <li><a href="../../about.html">About</a></li>
+            <li><a href="../../contact.html">Contact &amp; support</a></li>
+          </ul>
+        </div>
+        <div>
+          <b>Legal</b>
+          <ul>
+            <li><a href="../../terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="../../privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <script src="../../assets/js/engines.js"></script>
+    <script src="../../assets/js/labs.js"></script>
+    <script src="../../assets/js/app.js"></script>
+  </body>
+</html>

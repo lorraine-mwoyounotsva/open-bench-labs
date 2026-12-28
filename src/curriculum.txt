@@ -1,0 +1,72 @@
+Physics
+Measurement and units: SI units, significant figures, errors and uncertainty, scalars and vectors, dimensional analysis
+Mechanics: motion in a straight line (kinematics), projectile and circular motion, Newton's laws, friction, work, energy and power, momentum and collisions, rotational motion and torque, gravitation and orbits, statics and equilibrium
+Properties of matter: density, pressure, elasticity (Hooke's law), fluids (buoyancy, Bernoulli, viscosity), surface tension
+Oscillations and waves: simple harmonic motion, damping and resonance, wave properties, sound, the Doppler effect, interference, diffraction, standing waves
+Thermal physics: temperature, heat transfer (conduction, convection, radiation), specific and latent heat, gas laws, kinetic theory, the laws of thermodynamics, heat engines, entropy
+Electricity: charge, electric fields, potential, capacitance, current, Ohm's law, resistance, series and parallel circuits, Kirchhoff's laws, power, domestic electricity
+Magnetism and electromagnetism: magnetic fields, the motor effect, electromagnetic induction, generators, transformers, AC circuits
+Light and optics: reflection, refraction, lenses and mirrors, optical instruments, dispersion, polarisation, the electromagnetic spectrum
+Modern physics: the photoelectric effect, wave-particle duality, atomic models, energy levels, special and general relativity
+Nuclear and particle physics: radioactivity, half-life, fission and fusion, the standard model, quarks and leptons
+Quantum mechanics: the Schrödinger equation, uncertainty principle, quantum tunnelling, spin
+Astrophysics and cosmology: the solar system, stars and their life cycle, galaxies, the Big Bang, dark matter and dark energy
+Electronics: semiconductors, diodes, transistors, logic gates, sensors
+Further fields: condensed matter (solid-state) physics, plasma physics, biophysics, geophysics, medical physics
+Chemistry
+Foundations: matter and its states, elements, compounds and mixtures, separation techniques, lab safety
+Atomic structure: protons, neutrons and electrons, isotopes, electron configuration, orbitals, the periodic table and periodic trends
+Chemical bonding: ionic, covalent and metallic bonds, intermolecular forces, molecular shapes (VSEPR), hybridisation
+Stoichiometry: the mole, molar mass, chemical equations, limiting reagents, percentage yield, concentration
+Physical chemistry: gas laws, thermochemistry (enthalpy, Hess's law), entropy and Gibbs free energy, reaction rates (kinetics), chemical equilibrium, Le Chatelier's principle
+Acids, bases and salts: pH, strong and weak acids, buffers, titration, neutralisation
+Redox and electrochemistry: oxidation numbers, galvanic cells, electrolysis, batteries, corrosion
+Inorganic chemistry: groups of the periodic table, transition metals, coordination compounds, extraction of metals
+Organic chemistry: hydrocarbons (alkanes, alkenes, alkynes), functional groups (alcohols, aldehydes, ketones, carboxylic acids, esters, amines), isomerism, reaction mechanisms, polymers, aromatic compounds
+Analytical chemistry: qualitative analysis, chromatography, spectroscopy (IR, NMR, UV-Vis, mass spec), gravimetric and volumetric analysis
+Biochemistry: proteins, carbohydrates, lipids, nucleic acids, enzymes
+Nuclear chemistry: radioactive decay, nuclear reactions, uses of radioisotopes
+Applied chemistry: environmental chemistry (pollution, the ozone layer, green chemistry), industrial processes (Haber, Contact), materials science and nanochemistry, food and pharmaceutical chemistry
+Biology
+Cell biology: cell structure, organelles, prokaryotes and eukaryotes, cell membranes, transport (diffusion, osmosis, active transport), cell division (mitosis, meiosis)
+Biochemistry: biological molecules, enzymes, metabolism, photosynthesis, cellular respiration
+Genetics: DNA and RNA, protein synthesis, Mendelian inheritance, mutations, genetic disorders, genetic engineering, CRISPR, biotechnology
+Evolution: natural selection, adaptation, speciation, evidence for evolution, human evolution
+Classification and diversity: taxonomy, the kingdoms of life, viruses, bacteria, fungi, protists, plants, animals
+Plant biology: plant structure, transport (xylem and phloem), transpiration, reproduction, hormones, tropisms
+Human and animal anatomy and physiology: nutrition and digestion; respiratory, circulatory and excretory systems; nervous and endocrine systems; muscles and skeleton; reproduction; immunity; homeostasis
+The heart: structure of the heart, blood flow through the heart, the cardiac cycle, heart valves and heart sounds, the heart's electrical system (ECG), heart rate and cardiac output, coronary heart disease
+Microbiology: microorganisms, disease and pathogens, antibiotics, vaccines
+Ecology: ecosystems, food chains and webs, energy flow, nutrient cycles (carbon, nitrogen, water), populations, biodiversity, conservation, human impact and climate change
+Behaviour (ethology): animal behaviour, communication
+Developmental biology: embryology, growth, stem cells
+Further fields: molecular biology, bioinformatics, marine biology, neuroscience, immunology, pharmacology
+Mathematics
+Number: number types, place value, fractions, decimals and percentages, ratio and proportion, indices and surds, standard form, number bases
+Algebra: expressions, linear equations, inequalities, simultaneous equations, quadratics, polynomials, functions, sequences and series, logarithms, exponentials
+Geometry: angles, triangles, polygons, circles, circle theorems, congruence and similarity, transformations, constructions, area, perimeter and volume, coordinate geometry
+Trigonometry: trig ratios, Pythagoras, the sine and cosine rules, trig identities, graphs and equations
+Statistics: data collection, averages and spread, charts and graphs, distributions (normal, binomial), sampling, hypothesis testing, correlation and regression
+Probability: basic probability, combined events, tree diagrams, conditional probability, permutations and combinations
+Calculus: limits, differentiation, integration, differential equations, multivariable calculus, series (Taylor and Fourier)
+Vectors and matrices: vector operations, matrices, determinants, transformations
+Linear algebra: vector spaces, eigenvalues and eigenvectors
+Discrete mathematics: sets, logic, proof, graph theory, combinatorics, algorithms
+Pure mathematics: number theory, abstract algebra (groups, rings, fields), real and complex analysis, topology
+Applied mathematics: mechanics, numerical methods, optimisation, linear programming, mathematical modelling
+Financial mathematics: interest, depreciation, annuities, loans
+Engineering
+Core foundations (all branches): engineering mathematics, technical drawing and CAD, materials science, statics and dynamics, strength of materials, thermodynamics, fluid mechanics, engineering ethics and project management
+Mechanical: machine design, mechanisms (gears, cams, linkages), heat transfer, internal combustion engines, refrigeration and air conditioning, manufacturing processes (machining, welding, casting), vibrations
+Electrical: circuit theory, electrical machines (motors, generators, transformers), power systems, transmission and distribution, electrical installation and wiring, renewable energy systems
+Electronic and computer: analogue and digital electronics, microcontrollers and embedded systems, signal processing, communication systems, computer architecture
+Civil and structural: structural analysis, concrete and steel design, surveying, soil mechanics and geotechnics, hydraulics and water engineering, transport and highway engineering, construction management
+Chemical: mass and energy balances, unit operations (distillation, filtration, heat exchangers), reaction engineering, process control, plant design
+Control and mechatronics: control systems, PID control, sensors and actuators, robotics, automation and PLCs
+Other branches:
+Aerospace: aerodynamics, propulsion
+Biomedical: medical devices, biomechanics
+Environmental: waste and water treatment
+Mining and metallurgy
+Industrial engineering: production systems, quality control
+Software engineering
